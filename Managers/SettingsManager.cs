@@ -9,20 +9,20 @@ public class SettingsManager
 
     private const string SettingsPath = $"UserData/{SettingsFileName}";
 
-    private static readonly MelonPreferences_Category Category;
+    private static MelonPreferences_Category Category;
 
-    private static readonly MelonPreferences_Entry<List<int>> FPSListEntry;
+    private static MelonPreferences_Entry<List<int>> FPSListEntry;
 
-    static SettingsManager()
+    public static List<int> FPSList
+    {
+        get => FPSListEntry.Value;
+    }
+
+    public static void Init()
     {
         Category = MelonPreferences.CreateCategory(MelonBuildInfo.ModName);
         Category.SetFilePath(SettingsPath, false, false);
 
         FPSListEntry = Category.CreateEntry<List<int>>("CustomFPSList", [75, 480]);
-    }
-
-    public static List<int> FPSList
-    {
-        get => FPSListEntry.Value;
     }
 }

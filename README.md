@@ -1,6 +1,6 @@
 # CustomFPS
 
-Unlock special welcome and loading screens.
+Add custom FPS limit values.
 
 ## ❗Check out my other [mods](https://github.com/Asgragrt/AsgraMDMods/blob/main/README.md)❗
 
